@@ -786,6 +786,26 @@ const nannies = [
     zoomLevel: 1.1,
     objectPosition: '50% 50%'
   },
+  {
+    name: 'Roslinda Anak Wong',
+    image: '/New_Nannies/Roslinda Anak Wong.png',
+    background: { label: 'Background', items: ['Clinical Care Assistant'] },
+    education: { label: 'Education', value: 'NTec in Assistant Nurse' },
+    experience: { label: 'Experience', value: '' },
+    zoom: true,
+    zoomLevel: 1.2,
+    objectPosition: '35% 80%'
+  },
+  {
+    name: 'Nasriyah Naderah @ Qwisha',
+    image: '/New_Nannies/Nasriyah Naderah Qwisha.png',
+    background: { label: 'Background', items: ['Student'] },
+    education: { label: 'Education', value: 'Diploma in Midwifery' },
+    experience: { label: 'Experience', value: '' },
+    zoom: true,
+    zoomLevel: 1.2,
+    objectPosition: '44% 80%'
+  },
 ];
 
 export default function NannyList() {

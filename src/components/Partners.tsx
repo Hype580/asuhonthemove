@@ -13,6 +13,7 @@ const trustedPartners = [
   { name: 'Safe Fast', src: '/partners/Safe Fast.png' },
   { name: 'Jungle GYM', src: '/partners/Jungle GYM.png' },
   { name: 'Beebeeboo', src: '/partners/Beebeeboo.png' },
+  { name: "Binti Women's Gym", src: '/partners/Brand_Logo.png' },
 ];
 
 const supportedBy = [
@@ -37,7 +38,7 @@ const Partners = () => {
           Our Trusted Partners
         </h2>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-8 lg:gap-x-6 items-center justify-items-center">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-4 gap-y-8 lg:gap-x-6 items-center justify-items-center">
           {trustedPartners.map((partner) => (
             <div key={partner.name} className="flex items-center justify-center">
               <Image
